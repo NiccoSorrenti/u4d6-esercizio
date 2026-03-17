@@ -38,7 +38,7 @@ public class Main {
             double prelievo = scanner.nextDouble();
             contoOnLine.preleva(prelievo);
 
-            System.out.println("Saldo conto online: " + contoOnLine.getSaldo());
+            contoOnLine.stampaSaldo();
         } catch (BancaException ex) {
             System.out.println("Errore: " + ex.getMessage());
         }
